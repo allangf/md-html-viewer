@@ -180,8 +180,8 @@ In dynamic server mode, the browser calls `/api/tree`. The Python server scans t
 ```mermaid
 flowchart LR
   A[Markdown files] --> B[Python local server]
-  B --> C[/api/tree]
-  C --> D[Expandable side menu]
+  B --> C["/api/tree"]
+  C --> D["Expandable side menu"]
   D --> E[Rich HTML rendering]
 ```
 
@@ -192,8 +192,8 @@ In static mode, the navigation tree is loaded from `data/manifest.json`.
 ```mermaid
 flowchart LR
   A[Markdown files] --> B[Manifest generator]
-  B --> C[data/manifest.json]
-  C --> D[index.html]
+  B --> C["data/manifest.json"]
+  C --> D["index.html"]
 ```
 
 ## Manifest contract
@@ -272,3 +272,7 @@ To add a new theme:
 - Microsoft PowerShell documentation for cross-platform scripting on Windows.
 - Mermaid documentation for diagram syntax and rendering.
 - OWASP Cheat Sheet Series for XSS prevention and defense-in-depth guidance.
+
+## Changelog
+
+The bilingual change history is available in [`CHANGELOG.md`](../CHANGELOG.md).
