@@ -14,6 +14,7 @@ This package delivers an HTML-based Markdown documentation viewer with rich rend
 
 - [PT-BR — Uso, arquitetura e operação](docs/USO-E-ARQUITETURA.md)
 - [EN-US — Usage, architecture and operation](docs/USAGE-AND-ARCHITECTURE.en-US.md)
+- [PT-BR/EN-US — Changelog / Registro de alterações](CHANGELOG.md)
 
 ## PT-BR — Como usar
 

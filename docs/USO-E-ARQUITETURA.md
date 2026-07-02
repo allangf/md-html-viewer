@@ -180,8 +180,8 @@ No modo dinâmico, o navegador chama `/api/tree`. O servidor Python varre recurs
 ```mermaid
 flowchart LR
   A[Arquivos .md] --> B[Servidor Python]
-  B --> C[/api/tree]
-  C --> D[Menu lateral expansível]
+  B --> C["/api/tree"]
+  C --> D["Menu lateral expansível"]
   D --> E[Renderização HTML rica]
 ```
 
@@ -192,8 +192,8 @@ No modo estático, a árvore de navegação é carregada a partir de `data/manif
 ```mermaid
 flowchart LR
   A[Arquivos .md] --> B[Gerador de manifesto]
-  B --> C[data/manifest.json]
-  C --> D[index.html]
+  B --> C["data/manifest.json"]
+  C --> D["index.html"]
 ```
 
 ## Contrato do manifesto
@@ -272,3 +272,7 @@ Para adicionar um novo tema:
 - Microsoft PowerShell Documentation — scripts multiplataforma e execução no Windows.
 - Mermaid Documentation — sintaxe e renderização de diagramas.
 - OWASP Cheat Sheet Series — prevenção contra XSS e defesa em profundidade.
+
+## Registro de alterações
+
+O histórico bilíngue de mudanças está disponível em [`CHANGELOG.md`](../CHANGELOG.md).
