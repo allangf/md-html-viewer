@@ -1,0 +1,14 @@
+{
+  "light": {
+    "label": "Claro"
+  },
+  "dark": {
+    "label": "Escuro"
+  },
+  "colorblind": {
+    "label": "Daltônico"
+  },
+  "custom": {
+    "label": "Personalizado"
+  }
+}

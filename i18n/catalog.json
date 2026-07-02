@@ -1,0 +1,59 @@
+{
+  "pt-BR": {
+    "name": "Português (Brasil)",
+    "strings": {
+      "appTitle": "Markdown Dynamic HTML Viewer",
+      "appSubtitle": "Documentação interativa e navegável",
+      "skipToContent": "Ir para o conteúdo",
+      "language": "Idioma",
+      "theme": "Tema",
+      "customize": "Personalizar",
+      "search": "Pesquisar",
+      "searchPlaceholder": "Pesquisar documentos...",
+      "welcomeTitle": "Visualizador HTML dinâmico para Markdown",
+      "welcomeBody": "Selecione um arquivo no menu lateral. A árvore acompanha a estrutura dos diretórios publicados.",
+      "customThemeTitle": "Tema personalizado",
+      "cancel": "Cancelar",
+      "save": "Salvar",
+      "loadError": "Não foi possível carregar o documento"
+    }
+  },
+  "en-US": {
+    "name": "English (US)",
+    "strings": {
+      "appTitle": "Markdown Dynamic HTML Viewer",
+      "appSubtitle": "Interactive navigable documentation",
+      "skipToContent": "Skip to content",
+      "language": "Language",
+      "theme": "Theme",
+      "customize": "Customize",
+      "search": "Search",
+      "searchPlaceholder": "Search documents...",
+      "welcomeTitle": "Dynamic HTML viewer for Markdown",
+      "welcomeBody": "Select a file in the sidebar. The tree follows the published directory structure.",
+      "customThemeTitle": "Custom theme",
+      "cancel": "Cancel",
+      "save": "Save",
+      "loadError": "Could not load the document"
+    }
+  },
+  "es-US": {
+    "name": "Español (US)",
+    "strings": {
+      "appTitle": "Markdown Dynamic HTML Viewer",
+      "appSubtitle": "Documentación interactiva y navegable",
+      "skipToContent": "Ir al contenido",
+      "language": "Idioma",
+      "theme": "Tema",
+      "customize": "Personalizar",
+      "search": "Buscar",
+      "searchPlaceholder": "Buscar documentos...",
+      "welcomeTitle": "Visor HTML dinámico para Markdown",
+      "welcomeBody": "Seleccione un archivo en el menú lateral. El árbol sigue la estructura de directorios publicada.",
+      "customThemeTitle": "Tema personalizado",
+      "cancel": "Cancelar",
+      "save": "Guardar",
+      "loadError": "No fue posible cargar el documento"
+    }
+  }
+}

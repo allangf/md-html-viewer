@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "root": "markdown",
+  "generatedAt": "2026-07-01T22:13:26+0000",
+  "files": [
+    {
+      "path": "00-exemplo/introducao.md",
+      "title": "Introdução",
+      "size": 313,
+      "mtime": 1782954514
+    },
+    {
+      "path": "exemplo-arch/00-governanca/governanca.md",
+      "title": "Governança, convenções, siglas e referências",
+      "size": 25415,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/00-governanca/matriz-branches-ambientes.md",
+      "title": "Matriz de branches por ambiente",
+      "size": 6423,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/01-arquitetura/arquitetura-corporativa.md",
+      "title": "Arquitetura corporativa e modelos",
+      "size": 16091,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/README.md",
+      "title": "Projetos",
+      "size": 5408,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/aprovador-mackenzie.md",
+      "title": "aprovador_mackenzie",
+      "size": 4616,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/disponibilidade-back.md",
+      "title": "disponibilidade_back",
+      "size": 4574,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/disponibilidade-front.md",
+      "title": "disponibilidade_front",
+      "size": 4281,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/docente-back.md",
+      "title": "docente_back",
+      "size": 4642,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/infraestrutura.md",
+      "title": "Infraestrutura",
+      "size": 3759,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/mackappointment-back.md",
+      "title": "mackappointment_back",
+      "size": 5111,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/mackappointment-front.md",
+      "title": "mackappointment_front",
+      "size": 4159,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/mackavalia-front.md",
+      "title": "mackavalia-front",
+      "size": 4259,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/mackdrive.md",
+      "title": "MackDrive",
+      "size": 3956,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/mackedoc-db.md",
+      "title": "mackedoc-db",
+      "size": 2439,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/mackedoc-godpanel.md",
+      "title": "mackedoc-godpanel",
+      "size": 4379,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/mackedoc-notificacao.md",
+      "title": "mackedoc-notificacao",
+      "size": 4584,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/macklattes-back.md",
+      "title": "macklattes-back",
+      "size": 3642,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/macklattes-bd.md",
+      "title": "macklattes-bd",
+      "size": 2397,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/macklattesindicadores-back.md",
+      "title": "macklattesindicadores-back",
+      "size": 3700,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/mackleave-back.md",
+      "title": "mackleave-back",
+      "size": 4690,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/mackleave-front.md",
+      "title": "mackleave-front",
+      "size": 4102,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/mackresearch-back.md",
+      "title": "mackresearch_back",
+      "size": 4742,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/mackresearch-front.md",
+      "title": "mackresearch_front",
+      "size": 4154,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/mackresearch-integration.md",
+      "title": "mackresearch-integration",
+      "size": 4822,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/mackstreet-back.md",
+      "title": "mackstreet_back",
+      "size": 4375,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/mackstreet-front.md",
+      "title": "mackstreet_front",
+      "size": 4282,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/macksubmissao-back.md",
+      "title": "macksubmissao-back",
+      "size": 4417,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/macksubmissao-front.md",
+      "title": "macksubmissao-front",
+      "size": 4288,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/macksurvey-adesao.md",
+      "title": "macksurvey-adesao",
+      "size": 4540,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/macksurvey-collector.md",
+      "title": "macksurvey-collector",
+      "size": 2447,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/macksurvey-relatorio.md",
+      "title": "macksurvey-relatorio",
+      "size": 4552,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/macktime-back-carregamatriz.md",
+      "title": "macktime-back-carregamatriz",
+      "size": 3628,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/macktimetabling.md",
+      "title": "MackTimetabling",
+      "size": 3122,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/microfrontend.md",
+      "title": "MicroFrontend",
+      "size": 4655,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/pda-ensino.md",
+      "title": "pda-ensino",
+      "size": 4656,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/pda-extensao.md",
+      "title": "pda-extensao",
+      "size": 4636,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/pda-front.md",
+      "title": "pda_front",
+      "size": 4257,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/pda-gestao.md",
+      "title": "pda-gestao",
+      "size": 4644,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/pda-pesquisa.md",
+      "title": "pda-pesquisa",
+      "size": 4636,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/pda-relatorio.md",
+      "title": "pda-relatorio",
+      "size": 4602,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/spyglass-back.md",
+      "title": "spyglass-back",
+      "size": 4411,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/spyglass-front.md",
+      "title": "spyglass-front",
+      "size": 4051,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/spyglass-ismf.md",
+      "title": "spyglass-ismf",
+      "size": 3667,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/timetabling-back.md",
+      "title": "timetabling-back",
+      "size": 4971,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/02-projetos/timetabling-front.md",
+      "title": "timetabling-front",
+      "size": 4273,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/03-backend/backend-rest-eureka.md",
+      "title": "Backend, REST, OpenAPI, Eureka e Discovery",
+      "size": 30873,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/03-backend/docente-back-eureka-integracao-god-panel.md",
+      "title": "Docente Back — comparação Eureka/Discovery/Netflix OSS entre ambientes e `integracao-god-panel`",
+      "size": 19243,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/03-backend/eureka-discovery-correcao-eureka.md",
+      "title": "Eureka, Discovery e Netflix OSS — comparação entre branches",
+      "size": 16458,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/04-frontend/frontend-ux-microfrontend.md",
+      "title": "Frontend, UX e MicroFrontend",
+      "size": 97837,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/05-amqp/amqp-integracao-god-panel.md",
+      "title": "AMQP/RabbitMQ — comparação com `integracao-god-panel`",
+      "size": 15945,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/05-amqp/amqp-rabbitmq.md",
+      "title": "AMQP/RabbitMQ",
+      "size": 33743,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/06-dados-infraestrutura/dados-infraestrutura-devops.md",
+      "title": "Dados, infraestrutura e DevOps",
+      "size": 7756,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/07-seguranca-qualidade/seguranca-qualidade.md",
+      "title": "Segurança, qualidade e testes",
+      "size": 90297,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/08-debitos-roadmap/debitos-roadmap.md",
+      "title": "Débitos técnicos, roadmap e lacunas",
+      "size": 17745,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/09-apendices/modelos-apendices.md",
+      "title": "Apêndices e modelos complementares",
+      "size": 9293,
+      "mtime": 1782954546
+    },
+    {
+      "path": "exemplo-arch/README.md",
+      "title": "NSA — Documentação de arquitetura consolidada",
+      "size": 3337,
+      "mtime": 1782954546
+    }
+  ]
+}
